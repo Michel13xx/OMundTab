@@ -1,0 +1,4 @@
+name: Tab
+version: ${project.version}
+main: de.michel.tab.Tab.Main
+api-version: 1.18
